@@ -19,7 +19,7 @@ npm install --save react react-dom
 ~~~
 - babel 설치
 ~~~
-npm install --save-dev babel-core bable-loader babel-preset-react bable-preset-es2015 webpack webpack-dev-server
+npm install --save-dev babel-core babel-loader babel-preset-react babel-preset-es2015 webpack webpack-dev-server
 ~~~
 
 ### 디렉토리 구조
